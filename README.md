@@ -1,10 +1,10 @@
-# kod
+# ferplus_cnn_comparison
 
 This repository contains the main notebook used in the master's thesis experiments comparing selected convolutional neural network architectures for facial expression classification on the FER+ dataset.
 
 ## Contents
 
-- `kod_poprawiony.ipynb` - main experiment notebook.
+- `kod.ipynb` - main experiment notebook.
 
 ## Scope
 
