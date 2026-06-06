@@ -1,4 +1,4 @@
-# FER+ CNN comparison
+# kod
 
 This repository contains the main notebook used in the master's thesis experiments comparing selected convolutional neural network architectures for facial expression classification on the FER+ dataset.
 
